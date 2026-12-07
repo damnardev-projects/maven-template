@@ -29,8 +29,7 @@
 
 	<scm>
 		<url>https://github.com/damnardev-projects/maven-template</url>
-		<connection>scm:git:git://github.com/damnardev-projects/maven-template.git</connection>
-		<developerConnection>scm:git:git@github.com:damnardev-projects/maven-template.git</developerConnection>
+		<connection>scm:git:https://github.com/damnardev-projects/maven-template.git</connection>
 		<tag>HEAD</tag>
 	</scm>
 
